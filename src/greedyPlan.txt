@@ -1,0 +1,16 @@
+Plan
+
+- fixed events no recursion after measurement by chance
+
+Time unit: 0.05 hour
+
+Decision varible:
+    list for every wafer
+    lists have flow * layerCount element 
+    each is the time when it starts that process
+
+Possible relaxation:
+    best time sum 
+        sum all in left steps for al wafers
+            step.time/(step.capacity * step.quantity)
+
