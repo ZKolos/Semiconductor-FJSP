@@ -1,7 +1,13 @@
 from setUp import machines, waferCount, flow
+import numpy as np
 
+queues = []
+for i in range(14):
+   queues.append([])
 
-
+machines = []
+for i in range(8):
+    machines.append(np.full((machines[i]["quantity"], machines[i]["capacity"])))
 
 def importSample(FN):
  with open(FN, "r") as F:
@@ -19,8 +25,10 @@ def main():
     for i in range(waferCount):
        Dwafers.append([])
 
-     
-        
+    time = 0
+
+    while(1):
+        machines[0][0, :] -= 0.5
     
 
 if __name__ == "__main__":

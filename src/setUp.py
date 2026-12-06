@@ -3,7 +3,7 @@ import random
 #machines name, id, capacity pcs, time in hours
 machines = [
     { "name": "A",  "id": 0,  "capacity":50,    "time": 1,      "quantity" : 33},
-    { "name": "B",  "id": 1,  "capacity": 150,  "time": 4,      "quantity" : 27},
+    { "name": "B",  "id": 1,  "capacity": 150,  "time1": 4,   "time2": 3,   "quantity" : 27},
     { "name": "C",  "id": 2,  "capacity": 1,    "time": 0.5,   "quantity" : 9},
     { "name": "D",  "id": 3,  "capacity": 1,    "time": 0.5,    "quantity" : 8},
     { "name": "E",  "id": 4,  "capacity": 1,    "time": 0.5,    "quantity" : 14},
