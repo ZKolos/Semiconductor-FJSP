@@ -28,7 +28,7 @@ def main():
     time = 0
 
     while(1):
-        machines[0][0, :] -= 0.5
+        
     
 
 if __name__ == "__main__":
