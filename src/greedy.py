@@ -14,7 +14,14 @@ def importSample(FN):
 def main():
     fileName = "sample1.txt"
     wafers = importSample(fileName)
-    print(wafers)
+
+    Dwafers = []
+    for i in range(waferCount):
+       Dwafers.append([])
+
+     
+        
+    
 
 if __name__ == "__main__":
     main()

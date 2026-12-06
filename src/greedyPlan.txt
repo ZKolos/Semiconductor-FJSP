@@ -14,3 +14,6 @@ Possible relaxation:
         sum all in left steps for al wafers
             step.time/(step.capacity * step.quantity)
 
+Dual queue at layer start
+
+
